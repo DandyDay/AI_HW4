@@ -1,0 +1,396 @@
+Batch_size: 128
+Num_epoch: 30
+Learning_rate: 0.1
+Scheduler: MultiStepLR
+Scheduler_param: {'milestones': [15, 25], 'gamma': 0.1}
+Device: cpu
+============================================================
+SimplifiedResNet Training on CIFAR-10
+============================================================
+
+Epoch 1/30
+------------------------------------------------------------
+Train Loss: 1.6868 | Train Acc: 36.16%
+Test Loss: 1.4071 | Test Acc: 47.60%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 47.60%)
+
+Epoch 2/30
+------------------------------------------------------------
+Train Loss: 1.1719 | Train Acc: 57.40%
+Test Loss: 1.1417 | Test Acc: 59.19%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 59.19%)
+
+Epoch 3/30
+------------------------------------------------------------
+Train Loss: 0.9123 | Train Acc: 67.59%
+Test Loss: 1.1770 | Test Acc: 61.37%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 61.37%)
+
+Epoch 4/30
+------------------------------------------------------------
+Train Loss: 0.7760 | Train Acc: 72.79%
+Test Loss: 0.8853 | Test Acc: 69.14%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 69.14%)
+
+Epoch 5/30
+------------------------------------------------------------
+Train Loss: 0.6966 | Train Acc: 75.80%
+Test Loss: 0.9365 | Test Acc: 68.93%
+Learning Rate: 0.100000
+
+Epoch 6/30
+------------------------------------------------------------
+Train Loss: 0.6518 | Train Acc: 77.42%
+Test Loss: 0.8422 | Test Acc: 72.06%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 72.06%)
+
+Epoch 7/30
+------------------------------------------------------------
+Train Loss: 0.6229 | Train Acc: 78.53%
+Test Loss: 1.4993 | Test Acc: 60.44%
+Learning Rate: 0.100000
+
+Epoch 8/30
+------------------------------------------------------------
+Train Loss: 0.5908 | Train Acc: 79.75%
+Test Loss: 0.7422 | Test Acc: 75.66%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 75.66%)
+
+Epoch 9/30
+------------------------------------------------------------
+Train Loss: 0.5735 | Train Acc: 80.28%
+Test Loss: 0.7085 | Test Acc: 76.03%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 76.03%)
+
+Epoch 10/30
+------------------------------------------------------------
+Train Loss: 0.5658 | Train Acc: 80.46%
+Test Loss: 0.7215 | Test Acc: 74.77%
+Learning Rate: 0.100000
+
+Epoch 11/30
+------------------------------------------------------------
+Train Loss: 0.5555 | Train Acc: 80.89%
+Test Loss: 0.6736 | Test Acc: 77.37%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 77.37%)
+
+Epoch 12/30
+------------------------------------------------------------
+Train Loss: 0.5416 | Train Acc: 81.21%
+Test Loss: 0.6485 | Test Acc: 78.35%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 78.35%)
+
+Epoch 13/30
+------------------------------------------------------------
+Train Loss: 0.5331 | Train Acc: 81.59%
+Test Loss: 0.7083 | Test Acc: 76.75%
+Learning Rate: 0.100000
+
+Epoch 14/30
+------------------------------------------------------------
+Train Loss: 0.5249 | Train Acc: 81.79%
+Test Loss: 0.6283 | Test Acc: 78.15%
+Learning Rate: 0.100000
+
+Epoch 15/30
+------------------------------------------------------------
+Train Loss: 0.5156 | Train Acc: 82.41%
+Test Loss: 0.5855 | Test Acc: 80.17%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 80.17%)
+
+Epoch 16/30
+------------------------------------------------------------
+Train Loss: 0.3637 | Train Acc: 87.61%
+Test Loss: 0.3715 | Test Acc: 87.07%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 87.07%)
+
+Epoch 17/30
+------------------------------------------------------------
+Train Loss: 0.3184 | Train Acc: 89.09%
+Test Loss: 0.3507 | Test Acc: 87.72%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 87.72%)
+
+Epoch 18/30
+------------------------------------------------------------
+Train Loss: 0.2988 | Train Acc: 89.66%
+Test Loss: 0.3574 | Test Acc: 87.53%
+Learning Rate: 0.010000
+
+Epoch 19/30
+------------------------------------------------------------
+Train Loss: 0.2833 | Train Acc: 90.26%
+Test Loss: 0.3460 | Test Acc: 88.10%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 88.10%)
+
+Epoch 20/30
+------------------------------------------------------------
+Train Loss: 0.2754 | Train Acc: 90.49%
+Test Loss: 0.3426 | Test Acc: 88.14%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 88.14%)
+
+Epoch 21/30
+------------------------------------------------------------
+Train Loss: 0.2648 | Train Acc: 90.82%
+Test Loss: 0.3352 | Test Acc: 88.18%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 88.18%)
+
+Epoch 22/30
+------------------------------------------------------------
+Train Loss: 0.2606 | Train Acc: 90.99%
+Test Loss: 0.3373 | Test Acc: 88.46%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 88.46%)
+
+Epoch 23/30
+------------------------------------------------------------
+Train Loss: 0.2513 | Train Acc: 91.35%
+Test Loss: 0.3429 | Test Acc: 88.08%
+Learning Rate: 0.010000
+
+Epoch 24/30
+------------------------------------------------------------
+Train Loss: 0.2442 | Train Acc: 91.59%
+Test Loss: 0.3406 | Test Acc: 88.33%
+Learning Rate: 0.010000
+
+Epoch 25/30
+------------------------------------------------------------
+Train Loss: 0.2392 | Train Acc: 91.76%
+Test Loss: 0.3438 | Test Acc: 88.48%
+Learning Rate: 0.001000
+✓ New best model saved! (Acc: 88.48%)
+
+Epoch 26/30
+------------------------------------------------------------
+Train Loss: 0.2086 | Train Acc: 92.98%
+Test Loss: 0.3052 | Test Acc: 89.34%
+Learning Rate: 0.001000
+✓ New best model saved! (Acc: 89.34%)
+
+Epoch 27/30
+------------------------------------------------------------
+Train Loss: 0.1997 | Train Acc: 93.15%
+Test Loss: 0.3016 | Test Acc: 89.58%
+Learning Rate: 0.001000
+✓ New best model saved! (Acc: 89.58%)
+
+Epoch 28/30
+------------------------------------------------------------
+Train Loss: 0.1978 | Train Acc: 93.31%
+Test Loss: 0.3027 | Test Acc: 89.54%
+Learning Rate: 0.001000
+
+Epoch 29/30
+------------------------------------------------------------
+Train Loss: 0.1948 | Train Acc: 93.41%
+Test Loss: 0.3012 | Test Acc: 89.61%
+Learning Rate: 0.001000
+✓ New best model saved! (Acc: 89.61%)
+
+Epoch 30/30
+------------------------------------------------------------
+Train Loss: 0.1920 | Train Acc: 93.53%
+Test Loss: 0.2992 | Test Acc: 89.83%
+Learning Rate: 0.001000
+✓ New best model saved! (Acc: 89.83%)
+
+Training completed! Best Test Accuracy: 89.83%
+
+============================================================
+Training completed successfully!
+============================================================
+============================================================
+LeNet5 Training on CIFAR-10
+============================================================
+
+Epoch 1/30
+------------------------------------------------------------
+Train Loss: 2.0077 | Train Acc: 24.86%
+Test Loss: 1.8479 | Test Acc: 30.75%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 30.75%)
+
+Epoch 2/30
+------------------------------------------------------------
+Train Loss: 1.8362 | Train Acc: 31.35%
+Test Loss: 1.8283 | Test Acc: 33.16%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 33.16%)
+
+Epoch 3/30
+------------------------------------------------------------
+Train Loss: 1.7842 | Train Acc: 33.04%
+Test Loss: 1.7071 | Test Acc: 36.84%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 36.84%)
+
+Epoch 4/30
+------------------------------------------------------------
+Train Loss: 1.7629 | Train Acc: 34.22%
+Test Loss: 1.7612 | Test Acc: 35.60%
+Learning Rate: 0.100000
+
+Epoch 5/30
+------------------------------------------------------------
+Train Loss: 1.7353 | Train Acc: 35.51%
+Test Loss: 1.6526 | Test Acc: 37.79%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 37.79%)
+
+Epoch 6/30
+------------------------------------------------------------
+Train Loss: 1.7278 | Train Acc: 35.99%
+Test Loss: 1.7603 | Test Acc: 33.80%
+Learning Rate: 0.100000
+
+Epoch 7/30
+------------------------------------------------------------
+Train Loss: 1.7124 | Train Acc: 37.35%
+Test Loss: 1.6808 | Test Acc: 38.13%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 38.13%)
+
+Epoch 8/30
+------------------------------------------------------------
+Train Loss: 1.7199 | Train Acc: 37.05%
+Test Loss: 1.6164 | Test Acc: 39.49%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 39.49%)
+
+Epoch 9/30
+------------------------------------------------------------
+Train Loss: 1.6902 | Train Acc: 38.14%
+Test Loss: 1.6389 | Test Acc: 42.15%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 42.15%)
+
+Epoch 10/30
+------------------------------------------------------------
+Train Loss: 1.7027 | Train Acc: 37.68%
+Test Loss: 1.5660 | Test Acc: 43.93%
+Learning Rate: 0.100000
+✓ New best model saved! (Acc: 43.93%)
+
+Epoch 11/30
+------------------------------------------------------------
+Train Loss: 1.6994 | Train Acc: 37.93%
+Test Loss: 1.5782 | Test Acc: 42.06%
+Learning Rate: 0.100000
+
+Epoch 12/30
+------------------------------------------------------------
+Train Loss: 1.6929 | Train Acc: 38.16%
+Test Loss: 1.6523 | Test Acc: 39.93%
+Learning Rate: 0.100000
+
+Epoch 13/30
+------------------------------------------------------------
+Train Loss: 1.6940 | Train Acc: 38.41%
+Test Loss: 1.6398 | Test Acc: 41.49%
+Learning Rate: 0.100000
+
+Epoch 14/30
+------------------------------------------------------------
+Train Loss: 1.6844 | Train Acc: 38.39%
+Test Loss: 1.6564 | Test Acc: 38.04%
+Learning Rate: 0.100000
+
+Epoch 15/30
+------------------------------------------------------------
+Train Loss: 1.6800 | Train Acc: 39.07%
+Test Loss: 1.6573 | Test Acc: 40.26%
+Learning Rate: 0.010000
+
+Epoch 16/30
+------------------------------------------------------------
+Train Loss: 1.4783 | Train Acc: 46.86%
+Test Loss: 1.3416 | Test Acc: 52.02%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 52.02%)
+
+Epoch 17/30
+------------------------------------------------------------
+Train Loss: 1.3813 | Train Acc: 50.23%
+Test Loss: 1.2877 | Test Acc: 54.12%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 54.12%)
+
+Epoch 18/30
+------------------------------------------------------------
+Train Loss: 1.3440 | Train Acc: 51.53%
+Test Loss: 1.2590 | Test Acc: 55.22%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 55.22%)
+
+Epoch 19/30
+------------------------------------------------------------
+Train Loss: 1.3143 | Train Acc: 52.93%
+Test Loss: 1.2276 | Test Acc: 56.90%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 56.90%)
+
+Epoch 20/30
+------------------------------------------------------------
+Train Loss: 1.2859 | Train Acc: 54.05%
+Test Loss: 1.2083 | Test Acc: 57.01%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 57.01%)
+
+Epoch 21/30
+------------------------------------------------------------
+Train Loss: 1.2757 | Train Acc: 54.15%
+Test Loss: 1.1990 | Test Acc: 57.12%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 57.12%)
+
+Epoch 22/30
+------------------------------------------------------------
+Train Loss: 1.2620 | Train Acc: 55.04%
+Test Loss: 1.1926 | Test Acc: 57.47%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 57.47%)
+
+Epoch 23/30
+------------------------------------------------------------
+Train Loss: 1.2425 | Train Acc: 55.72%
+Test Loss: 1.1631 | Test Acc: 58.78%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 58.78%)
+
+Epoch 24/30
+------------------------------------------------------------
+Train Loss: 1.2283 | Train Acc: 56.22%
+Test Loss: 1.1453 | Test Acc: 59.74%
+Learning Rate: 0.010000
+✓ New best model saved! (Acc: 59.74%)
+
+Epoch 25/30
+------------------------------------------------------------
+Train Loss: 1.2148 | Train Acc: 56.68%
+Test Loss: 1.1653 | Test Acc: 58.82%
+Learning Rate: 0.001000
+
+Epoch 26/30
+------------------------------------------------------------
+Train Loss: 1.1715 | Train Acc: 58.27%
+Test Loss: 1.1030 | Test Acc: 61.15%
+Learning Rate: 0.001000
+✓ New best model saved! (Acc: 61.15%)
+
+Epoch 27/30
+------------------------------------------------------------
